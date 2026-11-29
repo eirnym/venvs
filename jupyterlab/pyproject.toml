@@ -23,7 +23,7 @@ dependencies = [
   "pip-autoremove == 0.10.0",
   "pipdeptree ==4.2.15",
   # debug
-  "icecream == 2.2.0",
+  "icecream ==2.3.0",
   # Data manipulation
   "polars ==2.1.0",
   "pyarrow ==26.0.1",
